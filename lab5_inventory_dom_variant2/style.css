@@ -1,0 +1,97 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  color: #111827;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+form {
+  display: grid;
+  gap: 12px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea,
+button {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: #7c3aed;
+  color: white;
+  font-weight: 700;
+}
+
+button:hover {
+  background: #6d28d9;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+tr {
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+tr.removing {
+  opacity: 0;
+  transform: translateX(20px);
+}
+
+.rarity-legendary {
+  background: #fef3c7;
+}
+
+.rarity-common {
+  background: #e5e7eb;
+}
+
+.error {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+.total {
+  font-weight: 700;
+  font-size: 18px;
+}

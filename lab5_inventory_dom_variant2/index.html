@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лабораторная работа №5 — Инвентарь</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="src/index.js" defer></script>
+  </head>
+  <body>
+    <main class="container">
+      <h1>Инвентарь игрока</h1>
+
+      <section class="card">
+        <h2>Добавить предмет</h2>
+        <form id="item-form">
+          <label>
+            Название
+            <input id="name" type="text" placeholder="Steel Sword" required />
+          </label>
+
+          <label>
+            Категория
+            <select id="category" required>
+              <option value="">Выберите категорию</option>
+              <option value="armor">Armor</option>
+              <option value="weapon">Weapon</option>
+              <option value="potion">Potion</option>
+            </select>
+          </label>
+
+          <label>
+            Редкость
+            <select id="rarity" required>
+              <option value="">Выберите редкость</option>
+              <option value="common">Common</option>
+              <option value="uncommon">Uncommon</option>
+              <option value="rare">Rare</option>
+              <option value="legendary">Legendary</option>
+            </select>
+          </label>
+
+          <label>
+            Урон для оружия
+            <input id="damage" type="number" min="0" placeholder="Например: 25" />
+          </label>
+
+          <label>
+            Описание
+            <textarea id="description" rows="3" required></textarea>
+          </label>
+
+          <button type="submit">Добавить</button>
+          <p id="form-error" class="error"></p>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Предметы</h2>
+        <p class="total">Всего предметов: <span id="total-items">0</span></p>
+
+        <table id="inventory-table">
+          <thead>
+            <tr>
+              <th>Название</th>
+              <th>Категория</th>
+              <th>Редкость</th>
+              <th>Урон</th>
+              <th>Действие</th>
+            </tr>
+          </thead>
+          <tbody id="inventory-body"></tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <h2>Описание предмета</h2>
+        <p id="item-details">Наведите курсор на строку таблицы, чтобы увидеть описание.</p>
+      </section>
+    </main>
+  </body>
+</html>

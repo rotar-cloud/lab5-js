@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лабораторная работа №5 — Финансы</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="src/index.js" defer></script>
+  </head>
+  <body>
+    <main class="container">
+      <h1>Учет личных финансов</h1>
+
+      <section class="card">
+        <h2>Добавить транзакцию</h2>
+        <form id="transaction-form">
+          <label>
+            Сумма
+            <input id="amount" type="number" step="0.01" placeholder="Например: 120 или -50" required />
+          </label>
+
+          <label>
+            Категория
+            <select id="category" required>
+              <option value="">Выберите категорию</option>
+              <option value="Доход">Доход</option>
+              <option value="Еда">Еда</option>
+              <option value="Транспорт">Транспорт</option>
+              <option value="Учеба">Учеба</option>
+              <option value="Развлечения">Развлечения</option>
+              <option value="Другое">Другое</option>
+            </select>
+          </label>
+
+          <label>
+            Описание
+            <textarea id="description" rows="3" placeholder="Введите описание транзакции" required></textarea>
+          </label>
+
+          <button type="submit">Добавить</button>
+          <p id="form-error" class="error"></p>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Транзакции</h2>
+        <p class="total">Общая сумма: <span id="total-amount">0.00</span></p>
+
+        <table id="transactions-table">
+          <thead>
+            <tr>
+              <th>Дата и время</th>
+              <th>Категория</th>
+              <th>Краткое описание</th>
+              <th>Действие</th>
+            </tr>
+          </thead>
+          <tbody id="transactions-body"></tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <h2>Полное описание</h2>
+        <p id="transaction-details">Нажмите на строку таблицы, чтобы увидеть полное описание.</p>
+      </section>
+    </main>
+  </body>
+</html>
